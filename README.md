@@ -15,26 +15,26 @@ Cada linha mostra uma prévia do **PNG original** e o link para baixá-lo. Os 21
 | Modelo | Prévia | Arquivo |
 |:---:|:---:|:---|
 | **01** | <img src="estaticas/Facecam%20Vertical%201.png" width="125" alt="Facecam vertical modelo 01"> | [PNG estático](estaticas/Facecam%20Vertical%201.png) |
+| **02** | <img src="estaticas/Facecam%20Vertical%202.png" width="125" alt="Facecam vertical modelo 02"> | [PNG estático](estaticas/Facecam%20Vertical%202.png) |
+| **03** | <img src="estaticas/Facecam%20Vertical%203.png" width="125" alt="Facecam vertical modelo 03"> | [PNG estático](estaticas/Facecam%20Vertical%203.png) |
+| **04** | <img src="estaticas/Facecam%20Vertical%204.png" width="125" alt="Facecam vertical modelo 04"> | [PNG estático](estaticas/Facecam%20Vertical%204.png) |
 | **05** | <img src="estaticas/Facecam%20Vertical%205.png" width="125" alt="Facecam vertical modelo 05"> | [PNG estático](estaticas/Facecam%20Vertical%205.png) |
+| **06** | <img src="estaticas/Facecam%20Vertical%206.png" width="125" alt="Facecam vertical modelo 06"> | [PNG estático](estaticas/Facecam%20Vertical%206.png) |
+| **07** | <img src="estaticas/Facecam%20Vertical%207.png" width="125" alt="Facecam vertical modelo 07"> | [PNG estático](estaticas/Facecam%20Vertical%207.png) |
+| **08** | <img src="estaticas/Facecam%20Vertical%208.png" width="125" alt="Facecam vertical modelo 08"> | [PNG estático](estaticas/Facecam%20Vertical%208.png) |
 | **09** | <img src="estaticas/Facecam%20Vertical%209.png" width="125" alt="Facecam vertical modelo 09"> | [PNG estático](estaticas/Facecam%20Vertical%209.png) |
+| **10** | <img src="estaticas/Facecam%20Vertical%2010.png" width="125" alt="Facecam vertical modelo 10"> | [PNG estático](estaticas/Facecam%20Vertical%2010.png) |
+| **11** | <img src="estaticas/Facecam%20Vertical%2011.png" width="125" alt="Facecam vertical modelo 11"> | [PNG estático](estaticas/Facecam%20Vertical%2011.png) |
 | **12** | <img src="estaticas/Facecam%20Vertical%2012.png" width="125" alt="Facecam vertical modelo 12"> | [PNG estático](estaticas/Facecam%20Vertical%2012.png) |
+| **13** | <img src="estaticas/Facecam%20Vertical%2013.png" width="125" alt="Facecam vertical modelo 13"> | [PNG estático](estaticas/Facecam%20Vertical%2013.png) |
 | **14** | <img src="estaticas/Facecam%20Vertical%2014.png" width="125" alt="Facecam vertical modelo 14"> | [PNG estático](estaticas/Facecam%20Vertical%2014.png) |
+| **15** | <img src="estaticas/Facecam%20Vertical%2015.png" width="125" alt="Facecam vertical modelo 15"> | [PNG estático](estaticas/Facecam%20Vertical%2015.png) |
+| **16** | <img src="estaticas/Facecam%20Vertical%2016.png" width="125" alt="Facecam vertical modelo 16"> | [PNG estático](estaticas/Facecam%20Vertical%2016.png) |
+| **17** | <img src="estaticas/Facecam%20Vertical%2017.png" width="125" alt="Facecam vertical modelo 17"> | [PNG estático](estaticas/Facecam%20Vertical%2017.png) |
 | **18** | <img src="estaticas/Facecam%20Vertical%2018.png" width="125" alt="Facecam vertical modelo 18"> | [PNG estático](estaticas/Facecam%20Vertical%2018.png) |
 | **19** | <img src="estaticas/Facecam%20Vertical%2019.png" width="125" alt="Facecam vertical modelo 19"> | [PNG estático](estaticas/Facecam%20Vertical%2019.png) |
 | **20** | <img src="estaticas/Facecam%20Vertical%2020.png" width="125" alt="Facecam vertical modelo 20"> | [PNG estático](estaticas/Facecam%20Vertical%2020.png) |
 | **21** | <img src="estaticas/Facecam%20Vertical%2021.png" width="125" alt="Facecam vertical modelo 21"> | [PNG estático](estaticas/Facecam%20Vertical%2021.png) |
-| **22** | <img src="estaticas/Facecam%20Vertical%2022.png" width="125" alt="Facecam vertical modelo 22"> | [PNG estático](estaticas/Facecam%20Vertical%2022.png) |
-| **23** | <img src="estaticas/Facecam%20Vertical%2023.png" width="125" alt="Facecam vertical modelo 23"> | [PNG estático](estaticas/Facecam%20Vertical%2023.png) |
-| **24** | <img src="estaticas/Facecam%20Vertical%2024.png" width="125" alt="Facecam vertical modelo 24"> | [PNG estático](estaticas/Facecam%20Vertical%2024.png) |
-| **25** | <img src="estaticas/Facecam%20Vertical%2025.png" width="125" alt="Facecam vertical modelo 25"> | [PNG estático](estaticas/Facecam%20Vertical%2025.png) |
-| **26** | <img src="estaticas/Facecam%20Vertical%2026.png" width="125" alt="Facecam vertical modelo 26"> | [PNG estático](estaticas/Facecam%20Vertical%2026.png) |
-| **27** | <img src="estaticas/Facecam%20Vertical%2027.png" width="125" alt="Facecam vertical modelo 27"> | [PNG estático](estaticas/Facecam%20Vertical%2027.png) |
-| **28** | <img src="estaticas/Facecam%20Vertical%2028.png" width="125" alt="Facecam vertical modelo 28"> | [PNG estático](estaticas/Facecam%20Vertical%2028.png) |
-| **29** | <img src="estaticas/Facecam%20Vertical%2029.png" width="125" alt="Facecam vertical modelo 29"> | [PNG estático](estaticas/Facecam%20Vertical%2029.png) |
-| **30** | <img src="estaticas/Facecam%20Vertical%2030.png" width="125" alt="Facecam vertical modelo 30"> | [PNG estático](estaticas/Facecam%20Vertical%2030.png) |
-| **31** | <img src="estaticas/Facecam%20Vertical%2031.png" width="125" alt="Facecam vertical modelo 31"> | [PNG estático](estaticas/Facecam%20Vertical%2031.png) |
-| **32** | <img src="estaticas/Facecam%20Vertical%2032.png" width="125" alt="Facecam vertical modelo 32"> | [PNG estático](estaticas/Facecam%20Vertical%2032.png) |
-| **33** | <img src="estaticas/Facecam%20Vertical%2033.png" width="125" alt="Facecam vertical modelo 33"> | [PNG estático](estaticas/Facecam%20Vertical%2033.png) |
 
 ## Conteúdo e formatos
 
