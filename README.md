@@ -1,36 +1,24 @@
-# Facecams Verticais — Estilo GTA 6 | 33 Modelos
+# Facecams Verticais — Estilo GTA 6 | 21 Modelos
 
-Coleção gratuita de **33 overlays verticais** para webcam em lives, vídeos e gravações: **21 estáticos (PNG)** e **12 animados (GIF)**, com estética neon inspirada no universo de **GTA 6**. Artes do **Guia do Streamer**, em projeto independente e **não oficial**.
+Coleção gratuita de **21 overlays verticais estáticos (PNG)** para webcam em lives, vídeos e gravações, com estética neon inspirada no universo de **GTA 6**. Artes do **Guia do Streamer**, em projeto independente e **não oficial**.
 
 > **Direitos autorais e licença:** este repositório é público para permitir downloads, mas os arquivos **não são de domínio público**, **não estão sob licença MIT** e **não podem ser redistribuídos** fora das condições de [`LICENSE.txt`](LICENSE.txt). É permitido utilizá-los em transmissões pessoais, inclusive monetizadas, conforme a licença.
 
 ## Prévia do pacote
 
-![Capa da coleção de 33 facecams verticais](assets/capa-facecams-verticais.png)
+![Capa da coleção de 21 facecams verticais](assets/capa-facecams-verticais.png)
 
-## Prévia dos 33 modelos
+## Prévia dos 21 modelos
 
-Cada linha mostra uma prévia do **arquivo original** e o link para baixá-lo. Os GIFs mantêm sua animação e os PNGs mantêm a resolução e o canal alfa originais. Nenhum desses 33 arquivos foi redesenhado, renomeado ou convertido.
+Cada linha mostra uma prévia do **PNG original** e o link para baixá-lo. Os 21 arquivos mantêm seus nomes, resolução e canal alfa originais.
 
 | Modelo | Prévia | Arquivo |
 |:---:|:---:|:---|
 | **01** | <img src="estaticas/Facecam%20Vertical%201.png" width="125" alt="Facecam vertical modelo 01"> | [PNG estático](estaticas/Facecam%20Vertical%201.png) |
-| **02** | <img src="animadas/Facecam%20Vertical%202.gif" width="125" alt="Facecam vertical modelo 02"> | [GIF animado](animadas/Facecam%20Vertical%202.gif) |
-| **03** | <img src="animadas/Facecam%20Vertical%203.gif" width="125" alt="Facecam vertical modelo 03"> | [GIF animado](animadas/Facecam%20Vertical%203.gif) |
-| **04** | <img src="animadas/Facecam%20Vertical%204.gif" width="125" alt="Facecam vertical modelo 04"> | [GIF animado](animadas/Facecam%20Vertical%204.gif) |
 | **05** | <img src="estaticas/Facecam%20Vertical%205.png" width="125" alt="Facecam vertical modelo 05"> | [PNG estático](estaticas/Facecam%20Vertical%205.png) |
-| **06** | <img src="animadas/Facecam%20Vertical%206.gif" width="125" alt="Facecam vertical modelo 06"> | [GIF animado](animadas/Facecam%20Vertical%206.gif) |
-| **07** | <img src="animadas/Facecam%20Vertical%207.gif" width="125" alt="Facecam vertical modelo 07"> | [GIF animado](animadas/Facecam%20Vertical%207.gif) |
-| **08** | <img src="animadas/Facecam%20Vertical%208.gif" width="125" alt="Facecam vertical modelo 08"> | [GIF animado](animadas/Facecam%20Vertical%208.gif) |
 | **09** | <img src="estaticas/Facecam%20Vertical%209.png" width="125" alt="Facecam vertical modelo 09"> | [PNG estático](estaticas/Facecam%20Vertical%209.png) |
-| **10** | <img src="animadas/Facecam%20Vertical%2010.gif" width="125" alt="Facecam vertical modelo 10"> | [GIF animado](animadas/Facecam%20Vertical%2010.gif) |
-| **11** | <img src="animadas/Facecam%20Vertical%2011.gif" width="125" alt="Facecam vertical modelo 11"> | [GIF animado](animadas/Facecam%20Vertical%2011.gif) |
 | **12** | <img src="estaticas/Facecam%20Vertical%2012.png" width="125" alt="Facecam vertical modelo 12"> | [PNG estático](estaticas/Facecam%20Vertical%2012.png) |
-| **13** | <img src="animadas/Facecam%20Vertical%2013.gif" width="125" alt="Facecam vertical modelo 13"> | [GIF animado](animadas/Facecam%20Vertical%2013.gif) |
 | **14** | <img src="estaticas/Facecam%20Vertical%2014.png" width="125" alt="Facecam vertical modelo 14"> | [PNG estático](estaticas/Facecam%20Vertical%2014.png) |
-| **15** | <img src="animadas/Facecam%20Vertical%2015.gif" width="125" alt="Facecam vertical modelo 15"> | [GIF animado](animadas/Facecam%20Vertical%2015.gif) |
-| **16** | <img src="animadas/Facecam%20Vertical%2016.gif" width="125" alt="Facecam vertical modelo 16"> | [GIF animado](animadas/Facecam%20Vertical%2016.gif) |
-| **17** | <img src="animadas/Facecam%20Vertical%2017.gif" width="125" alt="Facecam vertical modelo 17"> | [GIF animado](animadas/Facecam%20Vertical%2017.gif) |
 | **18** | <img src="estaticas/Facecam%20Vertical%2018.png" width="125" alt="Facecam vertical modelo 18"> | [PNG estático](estaticas/Facecam%20Vertical%2018.png) |
 | **19** | <img src="estaticas/Facecam%20Vertical%2019.png" width="125" alt="Facecam vertical modelo 19"> | [PNG estático](estaticas/Facecam%20Vertical%2019.png) |
 | **20** | <img src="estaticas/Facecam%20Vertical%2020.png" width="125" alt="Facecam vertical modelo 20"> | [PNG estático](estaticas/Facecam%20Vertical%2020.png) |
@@ -51,17 +39,15 @@ Cada linha mostra uma prévia do **arquivo original** e o link para baixá-lo. O
 ## Conteúdo e formatos
 
 - **21 PNGs estáticos**: resolução original de aproximadamente **941 × 1672 px** (um arquivo possui 940 × 1672 px), com canal alfa.
-- **12 GIFs animados**: nove quadros por arquivo, em diferentes dimensões conforme os originais. Os GIFs possuem informações de transparência em seus arquivos; confirme o resultado no OBS antes de entrar ao vivo.
 - Molduras com variantes de cenários tropicais, cidade noturna, carros, motos, perseguições policiais, prisão e elementos de crime fictício.
 - Espaço central destinado à webcam vertical, sem necessidade de instalar plugins apenas para usar a moldura.
 
-**Atenção:** este pacote contém **GIFs**, não WEBMs. Para preservar seus anexos, **não houve conversão de formatos**. Para maior eficiência no OBS, o usuário pode converter uma cópia pessoal para WEBM com transparência, respeitando a licença; o resultado e a compatibilidade dependem das configurações do programa.
 
 ## Como usar no OBS Studio
 
 1. Em **Fontes > + > Dispositivo de captura de vídeo**, adicione a webcam.
 2. Ajuste o enquadramento da câmera para uma região **vertical** e posicione-a na cena.
-3. Em **Fontes > + > Imagem**, selecione um arquivo da pasta `estaticas/` **ou** em **Fontes > + > Fonte de mídia**, selecione um arquivo GIF da pasta `animadas/` (o comportamento de reprodução pode variar conforme o OBS e a versão utilizada). Para GIFs, a fonte **Imagem** também pode exibir a animação, dependendo do suporte.
+3. Em **Fontes > + > Imagem**, selecione um dos 21 arquivos PNG da pasta `estaticas/`.
 4. Coloque o overlay **acima da webcam** na lista de Fontes.
 5. Ajuste posição e escala até que o vídeo apareça dentro da moldura. Se necessário, use o recorte da webcam (no Windows, **Alt + arrastar** as bordas) ou filtros de máscara para obter o enquadramento correto.
 6. Teste o resultado na prévia do OBS antes de transmitir. Caso o centro apareça com fundo sólido, verifique o arquivo, a transparência e a configuração da fonte.
@@ -72,7 +58,7 @@ Para dúvidas gerais de enquadramento e sobreposição no OBS Studio, veja tamb�
 
 ## Compatibilidade
 
-Compatível com programas de transmissão e edição que importem PNG/GIF e suportem seus respectivos recursos de transparência e animação, incluindo o **OBS Studio**, sujeito às limitações de cada aplicativo.
+Compatível com programas de transmissão e edição que importem imagens PNG com transparência, incluindo o **OBS Studio**, sujeito às limitações de cada aplicativo.
 
 ## Estrutura do repositório
 
@@ -84,10 +70,8 @@ facecam-gta-6-vertical/
 ├── .gitignore
 ├── assets/
 │   └── capa-facecams-verticais.png
-├── estaticas/          (21 PNGs originais)
-│   └── Facecam Vertical N.png
-└── animadas/           (12 GIFs originais)
-    └── Facecam Vertical N.gif
+└── estaticas/          (21 PNGs originais)
+    └── Facecam Vertical N.png
 ```
 
 ## Como baixar
