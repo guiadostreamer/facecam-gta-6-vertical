@@ -1,0 +1,98 @@
+LICENÇA DE USO GRATUITO COM RESTRIÇÕES
+FACECAMS VERTICAIS — ESTILO GTA 6 | ESTÁTICAS E ANIMADAS
+
+Versão da licença: 1.0
+Data: 26 de novembro de 2026
+Identificador: GDS-FACECAM-VERTICAL-NEON-2026-01
+
+Copyright © 2026 Leonardo — Guia do Streamer.
+Todos os direitos reservados.
+
+Direção criativa, conceito, personalização e publicação: Leonardo — Guia do Streamer.
+Recursos visuais desenvolvidos com auxílio de ferramentas de inteligência artificial.
+
+1. OBJETO E ESCOPO
+Esta licença aplica-se à coleção “Facecams Verticais — Estilo GTA 6”, identificada
+pelo código GDS-FACECAM-VERTICAL-NEON-2026-01, distribuída no repositório oficial
+https://github.com/guiadostreamer/facecam-gta-6-vertical .
+Inclui os 21 PNGs, os 12 GIFs, suas composições visuais específicas e documentação.
+O repositório é público para download; os arquivos NÃO são de domínio público,
+NÃO usam licença MIT e NÃO possuem licença livre para redistribuição.
+
+2. PERMISSÃO DE USO
+Concede-se licença gratuita, não exclusiva, pessoal e intransferível para:
+a) usar as facecams em transmissões pessoais, inclusive monetizadas;
+b) exibi-las em gravações, vídeos, capturas de tela e divulgação das próprias lives;
+c) importar PNGs e GIFs em softwares de transmissão ou edição compatíveis;
+d) ajustar tamanho, posição, cores, animação e efeitos somente para uso próprio;
+e) recortar, adaptar ou converter os arquivos para uso próprio, inclusive com ferramentas
+   de inteligência artificial, sem publicar, distribuir ou comercializar a versão alterada.
+
+3. RESTRIÇÕES
+Sem autorização prévia e escrita de Leonardo — Guia do Streamer, fica proibido:
+a) redistribuir, republicar, compartilhar ou disponibilizar arquivos originais ou
+   alterados em sites, repositórios, grupos, fóruns, serviços ou redes sociais;
+b) criar repositórios espelho, páginas alternativas de download, pacotes,
+   coleções, compilações ou templates contendo estes arquivos;
+c) fazer reupload de PNGs, GIFs, conversões ou derivados;
+d) vender, revender, alugar, sublicenciar, distribuir como pacote gratuito ou
+   comercializar os arquivos com ou sem associação a outros produtos;
+e) incorporar os arquivos a packs, cursos, templates ou serviços destinados a terceiros;
+f) publicar alterações, versões derivadas, conversões e reformulações que
+   reproduzam elementos substanciais desta coleção;
+g) alimentar ferramentas de inteligência artificial com os arquivos para gerar
+   versões destinadas a redistribuição, revenda ou atribuição de outra autoria;
+h) remover ou alterar avisos de autoria, licença e identificação desta coleção;
+i) atribuir a si ou a terceiros a autoria das artes específicas desta coleção;
+j) utilizar a marca Guia do Streamer sugerindo parceria ou endosso inexistente.
+
+4. MODIFICAÇÕES PARA USO PRÓPRIO
+As adaptações permitidas são exclusivamente para uso do próprio usuário.
+Alterar um arquivo não dá direito de distribuí-lo nem comercializá-lo.
+
+5. COMPARTILHAMENTO CORRETO
+Para recomendar esta coleção, compartilhe apenas o endereço oficial:
+https://github.com/guiadostreamer/facecam-gta-6-vertical
+Repositório público não equivale à permissão de redistribuição ou de revenda.
+
+6. AUTORIA E REGISTRO TÉCNICO
+O identificador GDS-FACECAM-VERTICAL-NEON-2026-01 designa esta coleção.
+Arquivos, datas, histórico de commits, tags e releases podem documentar sua evolução.
+A licença de uso não transfere ao usuário a titularidade ou autoria das artes.
+
+7. DIREITOS DE TERCEIROS E PROJETO INDEPENDENTE
+Este material é um projeto independente, inspirado em estética associada a GTA 6.
+Não é oficial, licenciado, aprovado ou patrocinado pela Rockstar Games ou
+Take-Two Interactive. Grand Theft Auto, GTA, Rockstar Games, Take-Two Interactive,
+OBS Studio e outras marcas citadas pertencem a seus respectivos titulares.
+Esta licença não concede direitos sobre marcas, personagens, músicas, logotipos
+ou outros materiais de terceiros, nem afasta direitos preexistentes.
+
+8. AUSÊNCIA DE GARANTIAS
+Arquivos fornecidos no estado em que se encontram, sem garantias de desempenho,
+compatibilidade universal ou adequação a finalidade específica.
+Transparência, reprodução e fluidez de GIFs dependem do software utilizado.
+
+9. VIOLAÇÃO E ENCERRAMENTO
+Descumprimento destes termos encerra a autorização de uso do infrator, sem prejuízo
+de medidas cabíveis. O uso não autorizado deve cessar e as cópias indevidamente
+publicadas devem ser retiradas.
+
+10. AUTORIZAÇÕES EXCEPCIONAIS
+Qualquer uso não expressamente permitido requer autorização prévia e escrita de
+Leonardo — Guia do Streamer. Ausência de resposta não representa autorização.
+
+11. ACEITAÇÃO
+O uso ou cópia dos arquivos pressupõe aceitação destas condições. Quem não
+concordar deve se abster de utilizá-los ou copiá-los.
+
+12. LIMITES DA PROTEÇÃO
+Esta licença diz respeito aos arquivos e composições específicas desta coleção.
+Não reivindica exclusividade sobre ideias genéricas, molduras, cenários tropicais,
+estética neon, técnicas de animação ou elementos pertencentes a terceiros.
+
+Projeto: Facecams Verticais — Estilo GTA 6 | 33 Modelos
+Coleção inicial: 1.0.0
+Identificador: GDS-FACECAM-VERTICAL-NEON-2026-01
+Responsável: Leonardo — Guia do Streamer
+Copyright © 2026. Todos os direitos reservados.

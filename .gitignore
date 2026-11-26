@@ -1,0 +1,9 @@
+# Arquivos temporários locais
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+*.swp
+.vscode/
+.idea/
